@@ -5,6 +5,9 @@
 ## Node-Red
 * [Interacting with Arduino](http://nodered.org/docs/hardware/arduino)
 
+## Firmata
+* http://firmata.org/wiki/Main_Page
+
 ## Android UI/UX Libraries
 * https://github.com/wasabeef/awesome-android-ui
 
