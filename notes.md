@@ -1,5 +1,6 @@
 ## Related Projects
 * https://github.com/josejuansanchez/android-playground
+* https://punchthrough.com/bean
 
 ## Android UI/UX Libraries
 * https://github.com/wasabeef/awesome-android-ui
