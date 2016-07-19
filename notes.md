@@ -2,6 +2,9 @@
 * https://github.com/josejuansanchez/android-playground
 * [LightBlue Bean](https://punchthrough.com/bean).
 
+## Node-Red
+* [Interacting with Arduino](http://nodered.org/docs/hardware/arduino)
+
 ## Android UI/UX Libraries
 * https://github.com/wasabeef/awesome-android-ui
 
