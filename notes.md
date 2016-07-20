@@ -4,6 +4,7 @@
 
 ## Node-Red
 * [Interacting with Arduino](http://nodered.org/docs/hardware/arduino)
+* [node-red-node-serialport](https://www.npmjs.com/package/node-red-node-serialport). Node-RED nodes to talk to serial ports.
 
 ## Firmata
 * http://firmata.org/wiki/Main_Page
