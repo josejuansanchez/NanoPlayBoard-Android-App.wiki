@@ -1,6 +1,7 @@
 ## Related Projects
 * https://github.com/josejuansanchez/android-playground
 * [LightBlue Bean](https://punchthrough.com/bean).
+* http://kinoma.com
 
 ## Node-Red
 * [Interacting with Arduino](http://nodered.org/docs/hardware/arduino)
