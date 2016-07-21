@@ -10,11 +10,5 @@
 ### Slides
 * [Node-Red. A visual tool for wiring the Internet of Things](https://www.eclipsecon.org/na2014/sites/default/files/slides/NodeREDeclipsecon2014.pdf)
 
-## Android UI/UX Libraries
-* https://github.com/wasabeef/awesome-android-ui
-
-## Read
-* https://medium.com/@christophe.smet1/flux-irl-building-a-hue-clone-bd62df85a456#.gq4njss9q
-
 ## PCBs
 * http://dirtypcbs.com
