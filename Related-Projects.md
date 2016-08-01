@@ -10,6 +10,7 @@
 * http://johnny-five.io
 * [Tindie](https://www.tindie.com). Buy awesome things directly from makers.
 * http://www.visualino.net
+* http://s4a.cat
 * https://codebender.cc
 * [BlocklyDuino](https://github.com/BlocklyDuino/BlocklyDuino). A web-based visual programming editor for Arduino.
 * [ArduBlock](https://github.com/taweili/ardublock). ArduBlock is a Block Programming Language for Arduino.
