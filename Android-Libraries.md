@@ -1,5 +1,6 @@
 ## Android UI/UX Libraries
 * https://github.com/wasabeef/awesome-android-ui
+* https://github.com/gabrielemariotti/cardslib/
 
 ## Chars and Graphs
 * https://github.com/PhilJay/MPAndroidChart
