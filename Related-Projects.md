@@ -19,3 +19,4 @@
 * https://octoblu.com
 * https://wiki.scratch.mit.edu/wiki/Scratch_Store
 * http://platformio.org
+* [Basic Education Shield](https://github.com/arduino/BasicEducationShield). This is an educational project carried by Arduino LLC.
