@@ -9,6 +9,7 @@
 * http://snap.berkeley.edu
 * http://johnny-five.io
 * [Tindie](https://www.tindie.com). Buy awesome things directly from makers.
+* http://www.visualino.net
 * [ArduBlock](https://github.com/taweili/ardublock). ArduBlock is a Block Programming Language for Arduino.
 * [MazBasica](https://github.com/hulkco/MazBasica). Arduino UNO trainer card.
 * [Crumble Controller](https://redfernelectronics.co.uk/product/crumble-controller/)
