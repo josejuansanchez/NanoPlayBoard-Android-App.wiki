@@ -10,3 +10,4 @@
 * [Tindie](https://www.tindie.com). Buy awesome things directly from makers.
 * [ArduBlock](https://github.com/taweili/ardublock). ArduBlock is a Block Programming Language for Arduino.
 * [MazBasica](https://github.com/hulkco/MazBasica). Arduino UNO trainer card.
+* [Crumble Controller](https://redfernelectronics.co.uk/product/crumble-controller/)
