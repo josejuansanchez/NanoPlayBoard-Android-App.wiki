@@ -16,3 +16,4 @@
 * [MazBasica](https://github.com/hulkco/MazBasica). Arduino UNO trainer card.
 * [Crumble Controller](https://redfernelectronics.co.uk/product/crumble-controller/)
 * https://octoblu.com
+* https://wiki.scratch.mit.edu/wiki/Scratch_Store
