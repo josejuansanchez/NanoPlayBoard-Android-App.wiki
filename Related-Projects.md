@@ -12,6 +12,8 @@
 * [Tindie](https://www.tindie.com). Buy awesome things directly from makers.
 * http://www.visualino.net
 * http://s4a.cat
+* https://scratch.mit.edu
+* https://www.scratchjr.org
 * https://codebender.cc
 * [BlocklyDuino](https://github.com/BlocklyDuino/BlocklyDuino). A web-based visual programming editor for Arduino.
 * http://www.mblock.cc
