@@ -1,1 +1,2 @@
 * Creative Theme | [demo](https://volny.github.io/creative-theme-jekyll/) | [github](https://github.com/volny/creative-theme-jekyll)
+* Landing Page | [demo](http://shaneweng.com/landing-page-theme/) | [github](https://github.com/swcool/landing-page-theme)
