@@ -14,3 +14,5 @@
   * [https://github.com/tino/pyFirmata]
   * [https://github.com/MrYsLab/PyMata]
   * [https://github.com/MrYsLab/pymata-aio]
+
+[See more libraries...](https://github.com/firmata/protocol)
