@@ -14,5 +14,7 @@
   * [https://github.com/tino/pyFirmata]
   * [https://github.com/MrYsLab/PyMata]
   * [https://github.com/MrYsLab/pymata-aio]
+* javascript
+  * http://johnny-five.io
 
 [See more libraries...](https://github.com/firmata/protocol)
