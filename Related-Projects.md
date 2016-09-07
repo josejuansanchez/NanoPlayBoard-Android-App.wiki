@@ -1,5 +1,6 @@
 ## Related Projects
 * https://github.com/josejuansanchez/android-playground
+* [Circuit Playground](https://www.adafruit.com/product/3000). Adafruit.
 
 ## Review
 * [LightBlue Bean](https://punchthrough.com/bean).
