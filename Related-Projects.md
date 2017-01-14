@@ -2,6 +2,7 @@
 * https://github.com/josejuansanchez/android-playground
 * [Circuit Playground](https://www.adafruit.com/product/3000). Adafruit.
 * [Proyecto REESS](http://www.sebyc.es/reess/index.htm). La robótica y el control del entorno por ordenador en la ESO.
+* [Espruino: Javascript of Things](http://www.espruino.com).
 
 ## Review
 * [LightBlue Bean](https://punchthrough.com/bean).
